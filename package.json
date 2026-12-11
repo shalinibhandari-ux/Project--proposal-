@@ -1,37 +1,29 @@
 {
-  "name": "@babel/compat-data",
+  "name": "@babel/helper-globals",
   "version": "7.29.7",
   "author": "The Babel Team (https://babel.dev/team)",
   "license": "MIT",
-  "description": "The compat-data to determine required Babel plugins",
+  "description": "A collection of JavaScript globals for Babel internal usage",
   "repository": {
     "type": "git",
     "url": "https://github.com/babel/babel.git",
-    "directory": "packages/babel-compat-data"
+    "directory": "packages/babel-helper-globals"
   },
   "publishConfig": {
     "access": "public"
   },
   "exports": {
-    "./plugins": "./plugins.js",
-    "./native-modules": "./native-modules.js",
-    "./corejs2-built-ins": "./corejs2-built-ins.js",
-    "./corejs3-shipped-proposals": "./corejs3-shipped-proposals.js",
-    "./overlapping-plugins": "./overlapping-plugins.js",
-    "./plugin-bugfixes": "./plugin-bugfixes.js"
-  },
-  "scripts": {
-    "build-data": "./scripts/download-compat-table.sh && node ./scripts/build-data.mjs && node ./scripts/build-modules-support.mjs && node ./scripts/build-bugfixes-targets.mjs"
+    "./data/browser-upper.json": "./data/browser-upper.json",
+    "./data/builtin-lower.json": "./data/builtin-lower.json",
+    "./data/builtin-upper.json": "./data/builtin-upper.json",
+    "./package.json": "./package.json"
   },
   "keywords": [
     "babel",
-    "compat-table",
-    "compat-data"
+    "globals"
   ],
   "devDependencies": {
-    "@mdn/browser-compat-data": "^6.0.8",
-    "core-js-compat": "^3.48.0",
-    "electron-to-chromium": "^1.5.278"
+    "globals": "^16.1.0"
   },
   "engines": {
     "node": ">=6.9.0"
